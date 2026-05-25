@@ -1,0 +1,9 @@
+"Ruleset"
+{
+    "Name"    "Mag_Drop[Vscript_Plugin]"
+    "Author"    "Solved/Devlos"
+    "Description"    "Drop Magazines with leftover Ammo"
+
+        // your script filename goes here, without the path (should be @ nmrih/scripts/vscripts)
+    "Script" "magf.nut"
+}
